@@ -1,61 +1,100 @@
-<h1 align="center">i12bp8</h1>
-
 <p align="center">
-  Student interested in web/mobile app security, bug bounties, reverse engineering, hardware experiments, and practical tooling.
+  <img src="./assets/profile-banner.svg" alt="i12bp8 - web security, mobile apps, reversing, hardware" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://i12bp8.xyz">website</a>
-  ·
-  <a href="https://t.me/i12bp8">telegram</a>
-  ·
-  <a href="mailto:contact@i12bp8.xyz">email</a>
-  ·
-  <a href="https://ko-fi.com/i12bp8">ko-fi</a>
+  <a href="https://i12bp8.xyz"><img src="https://img.shields.io/badge/website-i12bp8.xyz-a8d07a?style=for-the-badge&labelColor=111411&color=a8d07a"></a>
+  <a href="https://t.me/i12bp8"><img src="https://img.shields.io/badge/telegram-@i12bp8-a8d07a?style=for-the-badge&labelColor=111411&color=a8d07a"></a>
+  <a href="mailto:contact@i12bp8.xyz"><img src="https://img.shields.io/badge/email-contact@i12bp8.xyz-a8d07a?style=for-the-badge&labelColor=111411&color=a8d07a"></a>
+  <a href="https://ko-fi.com/i12bp8"><img src="https://img.shields.io/badge/ko--fi-i12bp8-a8d07a?style=for-the-badge&labelColor=111411&color=a8d07a"></a>
 </p>
 
-```txt
-student@lab:~$ whoami
-i12bp8 - curious security builder, still learning, always making notes
+<h3 align="center">student · security hobbyist · builder</h3>
 
-student@lab:~$ interests
-web apps / mobile apps / bug bounties / reversing / hardware / automation
-```
+I like taking systems apart to understand how they work. My main interests are web/mobile app security and bug bounties, but I also spend a lot of time on reverse engineering, hardware interfaces, odd protocols, and small tools that make research easier.
 
-## What I am into
+Still learning. Still breaking things in the lab. Still writing notes.
 
-I like taking systems apart to understand how they work. Web and mobile security are the main track for me, but I also spend a lot of time on reverse engineering, hardware interfaces, odd protocols, and small tools that make projects easier.
+---
 
-I do not pretend to know everything. I learn by building, testing, breaking, documenting, and turning messy notes into something usable.
+### Focus
 
-## Current Focus
+<table>
+  <tr>
+    <td width="50%">
+      <h3>Web + Mobile Security</h3>
+      <p>Auth, APIs, sessions, client-side behavior, app traffic, backend quirks, and bug bounty practice.</p>
+      <p><code>Burp Suite</code> <code>Android</code> <code>iOS</code> <code>APIs</code> <code>Frida</code></p>
+    </td>
+    <td width="50%">
+      <h3>Reverse Engineering</h3>
+      <p>Protocols, firmware, app internals, radio captures, file formats, and undocumented behavior.</p>
+      <p><code>Ghidra</code> <code>traffic</code> <code>firmware</code> <code>protocols</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>Hardware Experiments</h3>
+      <p>IR/RF/NFC projects, device behavior, weird interfaces, and physical systems that are fun to poke at.</p>
+      <p><code>IR</code> <code>RF</code> <code>NFC</code> <code>Flipper Zero</code></p>
+    </td>
+    <td width="50%">
+      <h3>Tooling</h3>
+      <p>Small scripts, parsers, browser automation, capture helpers, dashboards, and AI-assisted workflows.</p>
+      <p><code>Python</code> <code>TypeScript</code> <code>automation</code> <code>AI</code></p>
+    </td>
+  </tr>
+</table>
 
-| Area | What I am learning and building around |
-| --- | --- |
-| Web app security | Auth flows, APIs, sessions, access control, bug bounty practice |
-| Mobile app security | Android/iOS traffic, storage, runtime behavior, backend mapping |
-| Reverse engineering | Protocols, firmware, app internals, captures, file formats |
-| Tooling | Python/TypeScript scripts, parsers, dashboards, browser automation, AI-assisted workflows |
+---
 
-## Projects I Am Proud Of
+### Projects
 
-### TagTinker
+<table>
+  <tr>
+    <td width="35%">
+      <h3>TagTinker</h3>
+      <p>IR electronic shelf label experiments.</p>
+    </td>
+    <td>
+      A Flipper Zero app for experimenting with infrared electronic shelf labels. Hackaday wrote about it, which is a project moment I am genuinely proud of.
+      <br><br>
+      <a href="https://hackaday.com/2026/05/04/tagtinker-lets-you-hack-electronic-shelf-labels/"><strong>Read the Hackaday write-up</strong></a>
+      ·
+      <a href="https://github.com/i12bp8/TagTinker"><strong>Repository</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="35%">
+      <h3>flipper-mobib</h3>
+      <p>Belgian MOBIB card decoder.</p>
+    </td>
+    <td>
+      Read-only Flipper Zero app for exploring MOBIB transit card data.
+      <br><br>
+      <a href="https://github.com/i12bp8/flipper-mobib"><strong>Repository</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="35%">
+      <h3>wmbuster</h3>
+      <p>Wireless M-Bus experiments.</p>
+    </td>
+    <td>
+      Passive Wireless M-Bus listener work and protocol exploration.
+      <br><br>
+      <a href="https://github.com/i12bp8/wmbuster"><strong>Repository</strong></a>
+    </td>
+  </tr>
+</table>
 
-Flipper Zero app for experimenting with infrared electronic shelf labels.
+---
 
-Hackaday covered it here:  
-**[TagTinker Lets You Hack Electronic Shelf Labels](https://hackaday.com/2026/05/04/tagtinker-lets-you-hack-electronic-shelf-labels/)**
+### Contact
 
-### Other public work
-
-- [`flipper-mobib`](https://github.com/i12bp8/flipper-mobib) - read-only Belgian MOBIB transit card decoder for Flipper Zero.
-- [`wmbuster`](https://github.com/i12bp8/wmbuster) - passive Wireless M-Bus listener experiments.
-- [`TagTinker`](https://github.com/i12bp8/TagTinker) - ESL research using IR.
-- [`AdvancedRGB`](https://github.com/i12bp8/AdvancedRGB) - BLE RGB strip reverse engineering.
-
-## Contact
-
-- Telegram / Discord: `@i12bp8`
-- Email: `contact@i12bp8.xyz`
-- Website: [`i12bp8.xyz`](https://i12bp8.xyz)
+<p>
+  Telegram / Discord: <code>@i12bp8</code><br>
+  Email: <a href="mailto:contact@i12bp8.xyz"><code>contact@i12bp8.xyz</code></a><br>
+  Website: <a href="https://i12bp8.xyz"><code>i12bp8.xyz</code></a>
+</p>
 

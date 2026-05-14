@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">i12bp8 profile banner</title>
+  <desc id="desc">Dark grid banner for i12bp8, focused on web security, mobile security, reverse engineering, hardware, and tooling.</desc>
+  <defs>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#1f281f" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#111411"/>
+      <stop offset="0.55" stop-color="#0b0d0c"/>
+      <stop offset="1" stop-color="#151914"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" fill="url(#fade)"/>
+  <rect width="1200" height="360" fill="url(#grid)" opacity="0.75"/>
+  <rect x="36" y="34" width="1128" height="292" fill="none" stroke="#2d342a"/>
+  <rect x="68" y="66" width="16" height="16" fill="#a8d07a"/>
+  <text x="96" y="81" fill="#ece8dc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">i12bp8</text>
+  <text x="68" y="142" fill="#d8ad54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3">WEB SECURITY · MOBILE APPS · REVERSING · HARDWARE</text>
+  <text x="68" y="226" fill="#ece8dc" font-family="Georgia, Times New Roman, serif" font-size="92" font-weight="700" filter="url(#shadow)">i12bp8</text>
+  <text x="72" y="274" fill="#b8b09c" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700">taking systems apart to understand how they work</text>
+  <g transform="translate(810 74)">
+    <rect width="286" height="204" fill="#111411" stroke="#2d342a"/>
+    <rect x="0" y="0" width="286" height="38" fill="#151914" stroke="#2d342a"/>
+    <rect x="246" y="16" width="7" height="7" fill="none" stroke="#46523d"/>
+    <rect x="262" y="16" width="7" height="7" fill="none" stroke="#46523d"/>
+    <text x="20" y="65" fill="#a8d07a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">$ focus</text>
+    <text x="20" y="96" fill="#ece8dc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">bug bounties</text>
+    <text x="20" y="124" fill="#ece8dc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">mobile testing</text>
+    <text x="20" y="152" fill="#ece8dc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">protocol notes</text>
+    <text x="20" y="180" fill="#d8ad54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">TagTinker @ Hackaday</text>
+  </g>
+</svg>
